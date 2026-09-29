@@ -30,6 +30,7 @@ int main(int argc, char** argv) {
 
 - 如果有未定义的参数，代码会报错&exit(1)；但是flagfile文件里面的内容允许未定义；
 - 命令行参数和flagfile文件可以同时存在，以最后出现的为准；
+- 如果flagfile文件里存在重复的两个变量，以最后出现的为准；
 - bool ture的写法：
 
 ```
