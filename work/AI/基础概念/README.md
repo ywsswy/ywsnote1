@@ -44,7 +44,7 @@
 ```
 
 - token：模型眼里"一个可处理的最小语义碎片"，上下文窗口、计费、max_output 全是以它为单位的。你看到的所有 maxToken / contextWindow数字，都是"最多能装多少个这种碎片"；
-一个模型支持的contextWindow是固定的；input_tokens + output_tokens 能超过 contextWindow；
+一个模型支持的contextWindow是固定的；input_tokens + output_tokens 不能超过 contextWindow；
 
 - rule：可以理解成一段被填充进上下文的规则；各编程agent可能灵活根据源文件后缀确定本次使用的rule；
 
