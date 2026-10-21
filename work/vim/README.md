@@ -85,6 +85,11 @@ find . -regextype egrep -regex '.*\.((c)|(cc)|(cpp)|(h))' -type f >cscope.filesc
 cscope -Rbq
 # :cs add cscope.out
 
+
+【恢复】
+如果不小心删除了xx文件，但是xx.swp文件还在
+可以使用vim -r xx恢复
+
 【窗口操作】
 <c-w>n 创建新窗口
 <c-w><jkhl> 光标在窗口之间移动
