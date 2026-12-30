@@ -7,7 +7,7 @@ python编程讲究pythonic，同样C++也要cplusplusic。不要把C++写得四�
 主要参考[google的C++代码规范](https://blog.csdn.net/freeking101/article/details/78930381)
 个人整理如下：
 * 类型和变量应该是名词性的，函数名可以用“命令性”动词。
-* 类、结构体、类型定义（typedef）、枚举、【普通函数】。每个单词首字母大写，无下划线
+* 类、结构体、枚举、【普通函数】。每个单词首字母大写，无下划线
 ```
 class MyClass : public OtherClass {
  public: // 按照 public 、 protected、private 的顺序进行定义（缩进一个空格）

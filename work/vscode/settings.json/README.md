@@ -3,6 +3,7 @@
 【"update.mode"】: "none" 这个可以关闭自动更新
 【"chat.byokUtilityModelDefault"】: "mainAgent" 这是BYOK下agent的配置
 【"chat.agentHost.byokModels.enabled"】: true,同上
+【"chat.agentHost.byokModels.directEndpoints.enabled"】: true,同上
 
 怎么查看一个配置的默认值，json里，输入完key: 会自动弹出补全下拉框，会显示默认值，如果是实验性的配置，默认值可能会调整，所以最好显式写出来
 
@@ -195,6 +196,7 @@ at set1
     },
     "chat.editing.confirmEditRequestRemoval": false,
     "chat.agentHost.byokModels.enabled": true,
+    "chat.agentHost.byokModels.directEndpoints.enabled": true
     "chat.byokUtilityModelDefault": "mainAgent",
     "redhat.telemetry.enabled": false,
     "agents.voice.language": "zh"

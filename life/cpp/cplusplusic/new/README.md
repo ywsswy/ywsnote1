@@ -21,11 +21,11 @@ Your project's .h files.
 ## 4.1 构造函数的职责（不允许调用虚函数，<font color=red>应该怎么做</font>)
 ## 4.9 声明顺序
 public: 段 protected: 段，最后是 private: 段
-在每一段内顺序： 类型 (包括typedef，using 和嵌套的结构体与类)，常量，<font color=red>工厂函数</font>，构造函数，赋值运算符，析构函数，其它函数，数据成员
+在每一段内顺序： 类型 (包括using 和嵌套的结构体与类)，常量，<font color=red>工厂函数</font>，构造函数，赋值运算符，析构函数，其它函数，数据成员
 ## 6.14 
 整数用 0，浮点数用 0.0
 指针用 nullptr，nullptr 具备类型安全，而 0 和 NULL 通常都是整型，后者在函数重载和模板类型推导时会出问题
-## 6.24 别名用 using New = Old; 代替typedef Old Bar;
+## 6.24 别名用 using New = Old; 代替typedef Old New;代替 #define New Old
 ## 7.5 静态static变量 全局变量 const常量
 const type kValue = xxx;
 ## 8.1 注释

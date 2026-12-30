@@ -8,3 +8,15 @@
 
 * 这里有个容易疏忽的
 "hello " "world" 和 "hello world"这两个字符串是相等的
+
+
+* typedef
+int iaa(int i){
+	return i+1;
+}
+typedef int (*pfun)(int);
+int main(){
+	pfun p1;
+	p1 = &iaa;
+	return 0;
+}

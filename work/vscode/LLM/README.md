@@ -2,28 +2,33 @@ VSCode内置（built-in/无需手动安装）了Copilot插件（chat）
 
 使用自己的OpenAI Compatible的API Provider(Language Model)
 
-参见：https://code.visualstudio.com/docs/agent-customization/language-models#_add-a-custom-endpoint-model
+参见：https://code.visualstudio.com/docs/agent-customization/model-providers
 
-下面的auto切换：选择“Manage Models”，打开JSON格式手动编辑chatLanguageModels.json，格式示例：
+需要先配置
+"chat.agentHost.byokModels.enabled": true
+"chat.agentHost.byokModels.directEndpoints.enabled": true
+
+
+下面的copilot harness 添加模型，然后用图形化界面添加custom endpoint,apikey（图形化界面才安全）然后其他信息可以打开JSON格式手动编辑本地的chatLanguageModels.json（虽然是本地，但是ssh的时候也能让远端使用），格式示例：
 
 ```
 [
 	{
 		"name": "MyLLM",
 		"vendor": "customendpoint",
-		"apiKey": "<Your token>",
-		"apiType": "chat-completions",
+		"apiKey": "${input:chat.xjxjcnxjxjdjxxxx}",
+		"apiType": "messages",
 		"models": [
 			{
 				"id": "claude-opus-4-7",
 				"name": "claude-opus-4-7(myllm)",
-				"url": "http://<baseurl>",
+				"url": "https://<baseurl>",
 				"toolCalling": true,
 				"vision": true,
 				"maxInputTokens": 200000,
 				"maxOutputTokens": 64000,
 				"requestHeaders": {
-					"Authorization": "Bearer <Your token>"
+					"key": "value"
 				}
 			}
 		]

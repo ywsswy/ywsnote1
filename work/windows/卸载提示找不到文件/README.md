@@ -1,0 +1,1 @@
+Win+R 输入 appwiz.cpl 里面卸载
